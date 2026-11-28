@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-11-28T04:54:39.071Z",
+  "generatedAt": "2026-11-28T13:43:28.321Z",
   "location": {
     "name": "Altoona, IA",
     "latitude": 41.6312472,
     "longitude": -93.4658583
   },
   "station": {
-    "timestamp": "2026-11-28T04:45:00.000Z",
-    "temperatureF": 41.3,
-    "humidityPct": 89.5,
-    "windSpeedMph": 3.88,
-    "windGustMph": 5.25,
-    "windDirectionDeg": 132,
+    "timestamp": "2026-11-28T13:30:00.000Z",
+    "temperatureF": 35.2,
+    "humidityPct": 92.2,
+    "windSpeedMph": 0,
+    "windGustMph": 0,
+    "windDirectionDeg": 179,
     "rainRateInPerHr": 0,
-    "rainDayIn": 0.02,
-    "barometricPressureInHg": 29.797,
-    "pressureTrendInHg": -0.006,
+    "rainDayIn": 0,
+    "barometricPressureInHg": 29.71,
+    "pressureTrendInHg": 0.006,
     "uvIndex": null,
     "solarRadiationWm2": null
   },
@@ -25,72 +25,60 @@
     "gridY": 51,
     "observation": {
       "stationId": "KIKV",
-      "timestamp": "2026-11-28T03:35:00+00:00",
-      "temperatureC": 6,
-      "relativeHumidity": 93.300460393223,
-      "windSpeedKmh": 7.56,
-      "windDirectionDeg": 210,
-      "barometricPressurePa": 100920,
-      "textDescription": "Cloudy"
+      "timestamp": "2026-11-28T12:15:00+00:00",
+      "temperatureC": 2,
+      "relativeHumidity": 100,
+      "windSpeedKmh": 9.36,
+      "windDirectionDeg": 240,
+      "barometricPressurePa": 100580,
+      "textDescription": "Clear"
     },
     "forecast": [
       {
-        "name": "Tonight",
-        "startTime": "2026-11-27T22:00:00-06:00",
-        "endTime": "2026-11-28T06:00:00-06:00",
-        "isDaytime": false,
-        "temperature": 34,
-        "temperatureUnit": "F",
-        "windSpeed": "7 mph",
-        "windDirection": "WSW",
-        "shortForecast": "Chance Rain Showers then Partly Cloudy",
-        "probabilityOfPrecipitation": 13
-      },
-      {
-        "name": "Saturday",
-        "startTime": "2026-11-28T06:00:00-06:00",
+        "name": "Today",
+        "startTime": "2026-11-28T07:00:00-06:00",
         "endTime": "2026-11-28T18:00:00-06:00",
         "isDaytime": true,
-        "temperature": 51,
+        "temperature": 53,
         "temperatureUnit": "F",
-        "windSpeed": "3 to 7 mph",
+        "windSpeed": "5 to 9 mph",
         "windDirection": "W",
         "shortForecast": "Mostly Sunny then Slight Chance Light Rain",
         "probabilityOfPrecipitation": 18
       },
       {
-        "name": "Saturday Night",
+        "name": "Tonight",
         "startTime": "2026-11-28T18:00:00-06:00",
         "endTime": "2026-11-29T06:00:00-06:00",
         "isDaytime": false,
         "temperature": 36,
         "temperatureUnit": "F",
-        "windSpeed": "3 to 12 mph",
+        "windSpeed": "6 to 12 mph",
         "windDirection": "NW",
         "shortForecast": "Light Rain",
-        "probabilityOfPrecipitation": 93
+        "probabilityOfPrecipitation": 91
       },
       {
         "name": "Sunday",
         "startTime": "2026-11-29T06:00:00-06:00",
         "endTime": "2026-11-29T18:00:00-06:00",
         "isDaytime": true,
-        "temperature": 40,
+        "temperature": 41,
         "temperatureUnit": "F",
-        "windSpeed": "10 to 17 mph",
+        "windSpeed": "12 to 17 mph",
         "windDirection": "NNW",
         "shortForecast": "Chance Light Rain then Partly Sunny",
-        "probabilityOfPrecipitation": 38
+        "probabilityOfPrecipitation": 28
       },
       {
         "name": "Sunday Night",
         "startTime": "2026-11-29T18:00:00-06:00",
         "endTime": "2026-11-30T06:00:00-06:00",
         "isDaytime": false,
-        "temperature": 27,
+        "temperature": 26,
         "temperatureUnit": "F",
-        "windSpeed": "2 to 8 mph",
-        "windDirection": "W",
+        "windSpeed": "1 to 9 mph",
+        "windDirection": "WNW",
         "shortForecast": "Mostly Clear",
         "probabilityOfPrecipitation": 0
       },
@@ -99,9 +87,9 @@
         "startTime": "2026-11-30T06:00:00-06:00",
         "endTime": "2026-11-30T18:00:00-06:00",
         "isDaytime": true,
-        "temperature": 46,
+        "temperature": 45,
         "temperatureUnit": "F",
-        "windSpeed": "2 to 12 mph",
+        "windSpeed": "1 to 10 mph",
         "windDirection": "S",
         "shortForecast": "Sunny",
         "probabilityOfPrecipitation": 0
@@ -111,11 +99,11 @@
         "startTime": "2026-11-30T18:00:00-06:00",
         "endTime": "2026-12-01T06:00:00-06:00",
         "isDaytime": false,
-        "temperature": 36,
+        "temperature": 34,
         "temperatureUnit": "F",
-        "windSpeed": "10 mph",
+        "windSpeed": "9 mph",
         "windDirection": "SSE",
-        "shortForecast": "Partly Cloudy",
+        "shortForecast": "Mostly Cloudy",
         "probabilityOfPrecipitation": 0
       },
       {
@@ -123,7 +111,7 @@
         "startTime": "2026-12-01T06:00:00-06:00",
         "endTime": "2026-12-01T18:00:00-06:00",
         "isDaytime": true,
-        "temperature": 51,
+        "temperature": 50,
         "temperatureUnit": "F",
         "windSpeed": "7 to 10 mph",
         "windDirection": "S",
@@ -135,11 +123,11 @@
         "startTime": "2026-12-01T18:00:00-06:00",
         "endTime": "2026-12-02T06:00:00-06:00",
         "isDaytime": false,
-        "temperature": 36,
+        "temperature": 34,
         "temperatureUnit": "F",
         "windSpeed": "2 to 6 mph",
-        "windDirection": "SSW",
-        "shortForecast": "Mostly Clear",
+        "windDirection": "S",
+        "shortForecast": "Partly Cloudy",
         "probabilityOfPrecipitation": 0
       },
       {
@@ -147,9 +135,9 @@
         "startTime": "2026-12-02T06:00:00-06:00",
         "endTime": "2026-12-02T18:00:00-06:00",
         "isDaytime": true,
-        "temperature": 56,
+        "temperature": 55,
         "temperatureUnit": "F",
-        "windSpeed": "2 to 6 mph",
+        "windSpeed": "2 to 7 mph",
         "windDirection": "S",
         "shortForecast": "Mostly Sunny",
         "probabilityOfPrecipitation": 0
@@ -159,218 +147,230 @@
         "startTime": "2026-12-02T18:00:00-06:00",
         "endTime": "2026-12-03T06:00:00-06:00",
         "isDaytime": false,
-        "temperature": 43,
+        "temperature": 41,
         "temperatureUnit": "F",
         "windSpeed": "6 mph",
-        "windDirection": "SSW",
-        "shortForecast": "Mostly Cloudy",
-        "probabilityOfPrecipitation": 11
+        "windDirection": "SW",
+        "shortForecast": "Partly Cloudy",
+        "probabilityOfPrecipitation": 7
       },
       {
         "name": "Thursday",
         "startTime": "2026-12-03T06:00:00-06:00",
         "endTime": "2026-12-03T18:00:00-06:00",
         "isDaytime": true,
-        "temperature": 55,
+        "temperature": 53,
         "temperatureUnit": "F",
-        "windSpeed": "5 to 10 mph",
-        "windDirection": "SE",
+        "windSpeed": "3 to 8 mph",
+        "windDirection": "N",
         "shortForecast": "Chance Light Rain",
-        "probabilityOfPrecipitation": 48
+        "probabilityOfPrecipitation": 30
       },
       {
         "name": "Thursday Night",
         "startTime": "2026-12-03T18:00:00-06:00",
         "endTime": "2026-12-04T06:00:00-06:00",
         "isDaytime": false,
-        "temperature": 43,
+        "temperature": 41,
         "temperatureUnit": "F",
-        "windSpeed": "10 mph",
-        "windDirection": "SSE",
-        "shortForecast": "Light Rain Likely",
-        "probabilityOfPrecipitation": 58
+        "windSpeed": "8 mph",
+        "windDirection": "NE",
+        "shortForecast": "Chance Light Rain",
+        "probabilityOfPrecipitation": 50
       },
       {
         "name": "Friday",
         "startTime": "2026-12-04T06:00:00-06:00",
         "endTime": "2026-12-04T18:00:00-06:00",
         "isDaytime": true,
-        "temperature": 49,
+        "temperature": 50,
         "temperatureUnit": "F",
-        "windSpeed": "13 mph",
-        "windDirection": "NW",
-        "shortForecast": "Slight Chance Light Rain",
-        "probabilityOfPrecipitation": 24
+        "windSpeed": "8 to 12 mph",
+        "windDirection": "NNE",
+        "shortForecast": "Chance Light Rain",
+        "probabilityOfPrecipitation": 42
+      },
+      {
+        "name": "Friday Night",
+        "startTime": "2026-12-04T18:00:00-06:00",
+        "endTime": "2026-12-05T06:00:00-06:00",
+        "isDaytime": false,
+        "temperature": 34,
+        "temperatureUnit": "F",
+        "windSpeed": "6 to 9 mph",
+        "windDirection": "NNW",
+        "shortForecast": "Mostly Cloudy",
+        "probabilityOfPrecipitation": 14
       }
     ],
     "hourly": [
       {
-        "startTime": "2026-11-27T22:00:00-06:00",
-        "temperature": 40,
-        "temperatureUnit": "F",
-        "shortForecast": "Chance Rain Showers",
-        "probabilityOfPrecipitation": 13
-      },
-      {
-        "startTime": "2026-11-27T23:00:00-06:00",
-        "temperature": 41,
-        "temperatureUnit": "F",
-        "shortForecast": "Mostly Cloudy",
-        "probabilityOfPrecipitation": 9
-      },
-      {
-        "startTime": "2026-11-28T00:00:00-06:00",
-        "temperature": 40,
-        "temperatureUnit": "F",
-        "shortForecast": "Partly Cloudy",
-        "probabilityOfPrecipitation": 4
-      },
-      {
-        "startTime": "2026-11-28T01:00:00-06:00",
-        "temperature": 39,
-        "temperatureUnit": "F",
-        "shortForecast": "Mostly Clear",
-        "probabilityOfPrecipitation": 3
-      },
-      {
-        "startTime": "2026-11-28T02:00:00-06:00",
-        "temperature": 37,
-        "temperatureUnit": "F",
-        "shortForecast": "Clear",
-        "probabilityOfPrecipitation": 0
-      },
-      {
-        "startTime": "2026-11-28T03:00:00-06:00",
+        "startTime": "2026-11-28T07:00:00-06:00",
         "temperature": 36,
         "temperatureUnit": "F",
-        "shortForecast": "Clear",
-        "probabilityOfPrecipitation": 0
-      },
-      {
-        "startTime": "2026-11-28T04:00:00-06:00",
-        "temperature": 35,
-        "temperatureUnit": "F",
-        "shortForecast": "Clear",
-        "probabilityOfPrecipitation": 0
-      },
-      {
-        "startTime": "2026-11-28T05:00:00-06:00",
-        "temperature": 35,
-        "temperatureUnit": "F",
-        "shortForecast": "Partly Cloudy",
-        "probabilityOfPrecipitation": 0
-      },
-      {
-        "startTime": "2026-11-28T06:00:00-06:00",
-        "temperature": 34,
-        "temperatureUnit": "F",
         "shortForecast": "Sunny",
-        "probabilityOfPrecipitation": 0
-      },
-      {
-        "startTime": "2026-11-28T07:00:00-06:00",
-        "temperature": 34,
-        "temperatureUnit": "F",
-        "shortForecast": "Mostly Sunny",
         "probabilityOfPrecipitation": 0
       },
       {
         "startTime": "2026-11-28T08:00:00-06:00",
-        "temperature": 35,
+        "temperature": 36,
+        "temperatureUnit": "F",
+        "shortForecast": "Sunny",
+        "probabilityOfPrecipitation": 0
+      },
+      {
+        "startTime": "2026-11-28T09:00:00-06:00",
+        "temperature": 39,
         "temperatureUnit": "F",
         "shortForecast": "Mostly Sunny",
         "probabilityOfPrecipitation": 0
       },
       {
-        "startTime": "2026-11-28T09:00:00-06:00",
-        "temperature": 38,
-        "temperatureUnit": "F",
-        "shortForecast": "Sunny",
-        "probabilityOfPrecipitation": 0
-      },
-      {
         "startTime": "2026-11-28T10:00:00-06:00",
-        "temperature": 42,
+        "temperature": 44,
         "temperatureUnit": "F",
-        "shortForecast": "Sunny",
+        "shortForecast": "Mostly Sunny",
         "probabilityOfPrecipitation": 0
       },
       {
         "startTime": "2026-11-28T11:00:00-06:00",
-        "temperature": 46,
+        "temperature": 48,
         "temperatureUnit": "F",
         "shortForecast": "Mostly Sunny",
         "probabilityOfPrecipitation": 0
       },
       {
         "startTime": "2026-11-28T12:00:00-06:00",
-        "temperature": 48,
+        "temperature": 51,
         "temperatureUnit": "F",
-        "shortForecast": "Mostly Sunny",
-        "probabilityOfPrecipitation": 1
+        "shortForecast": "Partly Sunny",
+        "probabilityOfPrecipitation": 0
       },
       {
         "startTime": "2026-11-28T13:00:00-06:00",
-        "temperature": 50,
+        "temperature": 53,
         "temperatureUnit": "F",
-        "shortForecast": "Mostly Sunny",
+        "shortForecast": "Partly Sunny",
         "probabilityOfPrecipitation": 1
       },
       {
         "startTime": "2026-11-28T14:00:00-06:00",
-        "temperature": 51,
+        "temperature": 52,
         "temperatureUnit": "F",
         "shortForecast": "Partly Sunny",
-        "probabilityOfPrecipitation": 2
+        "probabilityOfPrecipitation": 1
       },
       {
         "startTime": "2026-11-28T15:00:00-06:00",
-        "temperature": 51,
+        "temperature": 52,
         "temperatureUnit": "F",
-        "shortForecast": "Mostly Cloudy",
-        "probabilityOfPrecipitation": 7
+        "shortForecast": "Partly Sunny",
+        "probabilityOfPrecipitation": 3
       },
       {
         "startTime": "2026-11-28T16:00:00-06:00",
-        "temperature": 50,
+        "temperature": 51,
         "temperatureUnit": "F",
         "shortForecast": "Mostly Cloudy",
-        "probabilityOfPrecipitation": 11
+        "probabilityOfPrecipitation": 9
       },
       {
         "startTime": "2026-11-28T17:00:00-06:00",
-        "temperature": 48,
+        "temperature": 49,
         "temperatureUnit": "F",
         "shortForecast": "Slight Chance Light Rain",
         "probabilityOfPrecipitation": 18
       },
       {
         "startTime": "2026-11-28T18:00:00-06:00",
-        "temperature": 47,
+        "temperature": 48,
         "temperatureUnit": "F",
-        "shortForecast": "Light Rain Likely",
-        "probabilityOfPrecipitation": 58
+        "shortForecast": "Chance Light Rain",
+        "probabilityOfPrecipitation": 41
       },
       {
         "startTime": "2026-11-28T19:00:00-06:00",
+        "temperature": 46,
+        "temperatureUnit": "F",
+        "shortForecast": "Light Rain Likely",
+        "probabilityOfPrecipitation": 62
+      },
+      {
+        "startTime": "2026-11-28T20:00:00-06:00",
         "temperature": 45,
+        "temperatureUnit": "F",
+        "shortForecast": "Light Rain Likely",
+        "probabilityOfPrecipitation": 71
+      },
+      {
+        "startTime": "2026-11-28T21:00:00-06:00",
+        "temperature": 44,
+        "temperatureUnit": "F",
+        "shortForecast": "Light Rain",
+        "probabilityOfPrecipitation": 85
+      },
+      {
+        "startTime": "2026-11-28T22:00:00-06:00",
+        "temperature": 43,
+        "temperatureUnit": "F",
+        "shortForecast": "Light Rain",
+        "probabilityOfPrecipitation": 91
+      },
+      {
+        "startTime": "2026-11-28T23:00:00-06:00",
+        "temperature": 42,
+        "temperatureUnit": "F",
+        "shortForecast": "Light Rain",
+        "probabilityOfPrecipitation": 89
+      },
+      {
+        "startTime": "2026-11-29T00:00:00-06:00",
+        "temperature": 42,
+        "temperatureUnit": "F",
+        "shortForecast": "Light Rain",
+        "probabilityOfPrecipitation": 85
+      },
+      {
+        "startTime": "2026-11-29T01:00:00-06:00",
+        "temperature": 41,
         "temperatureUnit": "F",
         "shortForecast": "Light Rain Likely",
         "probabilityOfPrecipitation": 74
       },
       {
-        "startTime": "2026-11-28T20:00:00-06:00",
-        "temperature": 44,
+        "startTime": "2026-11-29T02:00:00-06:00",
+        "temperature": 41,
         "temperatureUnit": "F",
-        "shortForecast": "Light Rain",
-        "probabilityOfPrecipitation": 88
+        "shortForecast": "Light Rain Likely",
+        "probabilityOfPrecipitation": 67
       },
       {
-        "startTime": "2026-11-28T21:00:00-06:00",
-        "temperature": 43,
+        "startTime": "2026-11-29T03:00:00-06:00",
+        "temperature": 40,
         "temperatureUnit": "F",
-        "shortForecast": "Light Rain",
-        "probabilityOfPrecipitation": 92
+        "shortForecast": "Light Rain Likely",
+        "probabilityOfPrecipitation": 58
+      },
+      {
+        "startTime": "2026-11-29T04:00:00-06:00",
+        "temperature": 39,
+        "temperatureUnit": "F",
+        "shortForecast": "Chance Light Rain",
+        "probabilityOfPrecipitation": 44
+      },
+      {
+        "startTime": "2026-11-29T05:00:00-06:00",
+        "temperature": 38,
+        "temperatureUnit": "F",
+        "shortForecast": "Chance Light Rain",
+        "probabilityOfPrecipitation": 37
+      },
+      {
+        "startTime": "2026-11-29T06:00:00-06:00",
+        "temperature": 38,
+        "temperatureUnit": "F",
+        "shortForecast": "Chance Light Rain",
+        "probabilityOfPrecipitation": 28
       }
     ]
   }
