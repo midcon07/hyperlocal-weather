@@ -1588,5 +1588,10 @@
     "timestamp": "2026-12-06T01:57:04.619Z",
     "stationTemperatureF": 47,
     "nwsTemperatureC": 8
+  },
+  {
+    "timestamp": "2026-12-06T09:43:57.843Z",
+    "stationTemperatureF": 46.3,
+    "nwsTemperatureC": 8
   }
 ]
