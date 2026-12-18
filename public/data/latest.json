@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-18T19:53:45.826Z",
+  "generatedAt": "2026-12-18T23:11:35.930Z",
   "location": {
     "name": "Altoona, IA",
     "latitude": 41.6312472,
     "longitude": -93.4658583
   },
   "station": {
-    "timestamp": "2026-12-18T19:45:00.000Z",
-    "temperatureF": 34.8,
-    "humidityPct": 67.7,
-    "windSpeedMph": 1.69,
-    "windGustMph": 4.38,
-    "windDirectionDeg": 12,
+    "timestamp": "2026-12-18T23:00:00.000Z",
+    "temperatureF": 33,
+    "humidityPct": 69,
+    "windSpeedMph": 0,
+    "windGustMph": 2.31,
+    "windDirectionDeg": 29,
     "rainRateInPerHr": 0,
     "rainDayIn": 0,
-    "barometricPressureInHg": 30.152,
-    "pressureTrendInHg": -0.089,
+    "barometricPressureInHg": 30.134,
+    "pressureTrendInHg": -0.023,
     "uvIndex": null,
     "solarRadiationWm2": null
   },
@@ -25,23 +25,23 @@
     "gridY": 51,
     "observation": {
       "stationId": "KIKV",
-      "timestamp": "2026-12-18T18:55:00+00:00",
-      "temperatureC": 2,
-      "relativeHumidity": 59.805954669926,
-      "windSpeedKmh": 5.4,
+      "timestamp": "2026-12-18T22:35:00+00:00",
+      "temperatureC": null,
+      "relativeHumidity": null,
+      "windSpeedKmh": null,
       "windDirectionDeg": null,
-      "barometricPressurePa": 102170,
+      "barometricPressurePa": null,
       "textDescription": "Clear"
     },
     "forecast": [
       {
         "name": "This Afternoon",
-        "startTime": "2026-12-18T13:00:00-06:00",
+        "startTime": "2026-12-18T17:00:00-06:00",
         "endTime": "2026-12-18T18:00:00-06:00",
         "isDaytime": true,
         "temperature": 37,
         "temperatureUnit": "F",
-        "windSpeed": "3 mph",
+        "windSpeed": "2 mph",
         "windDirection": "ESE",
         "shortForecast": "Sunny",
         "probabilityOfPrecipitation": 0
@@ -53,7 +53,7 @@
         "isDaytime": false,
         "temperature": 25,
         "temperatureUnit": "F",
-        "windSpeed": "3 to 8 mph",
+        "windSpeed": "5 to 8 mph",
         "windDirection": "SSE",
         "shortForecast": "Partly Cloudy",
         "probabilityOfPrecipitation": 0
@@ -205,34 +205,6 @@
     ],
     "hourly": [
       {
-        "startTime": "2026-12-18T13:00:00-06:00",
-        "temperature": 36,
-        "temperatureUnit": "F",
-        "shortForecast": "Sunny",
-        "probabilityOfPrecipitation": 0
-      },
-      {
-        "startTime": "2026-12-18T14:00:00-06:00",
-        "temperature": 36,
-        "temperatureUnit": "F",
-        "shortForecast": "Sunny",
-        "probabilityOfPrecipitation": 0
-      },
-      {
-        "startTime": "2026-12-18T15:00:00-06:00",
-        "temperature": 36,
-        "temperatureUnit": "F",
-        "shortForecast": "Sunny",
-        "probabilityOfPrecipitation": 0
-      },
-      {
-        "startTime": "2026-12-18T16:00:00-06:00",
-        "temperature": 35,
-        "temperatureUnit": "F",
-        "shortForecast": "Sunny",
-        "probabilityOfPrecipitation": 0
-      },
-      {
         "startTime": "2026-12-18T17:00:00-06:00",
         "temperature": 33,
         "temperatureUnit": "F",
@@ -371,6 +343,34 @@
         "temperatureUnit": "F",
         "shortForecast": "Partly Sunny",
         "probabilityOfPrecipitation": 4
+      },
+      {
+        "startTime": "2026-12-19T13:00:00-06:00",
+        "temperature": 43,
+        "temperatureUnit": "F",
+        "shortForecast": "Partly Sunny",
+        "probabilityOfPrecipitation": 4
+      },
+      {
+        "startTime": "2026-12-19T14:00:00-06:00",
+        "temperature": 44,
+        "temperatureUnit": "F",
+        "shortForecast": "Partly Sunny",
+        "probabilityOfPrecipitation": 5
+      },
+      {
+        "startTime": "2026-12-19T15:00:00-06:00",
+        "temperature": 45,
+        "temperatureUnit": "F",
+        "shortForecast": "Mostly Sunny",
+        "probabilityOfPrecipitation": 4
+      },
+      {
+        "startTime": "2026-12-19T16:00:00-06:00",
+        "temperature": 43,
+        "temperatureUnit": "F",
+        "shortForecast": "Mostly Sunny",
+        "probabilityOfPrecipitation": 2
       }
     ]
   }
