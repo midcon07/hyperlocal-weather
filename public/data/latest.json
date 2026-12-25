@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-25T00:04:51.716Z",
+  "generatedAt": "2026-12-25T05:44:23.669Z",
   "location": {
     "name": "Altoona, IA",
     "latitude": 41.6312472,
     "longitude": -93.4658583
   },
   "station": {
-    "timestamp": "2026-12-25T00:00:00.000Z",
-    "temperatureF": 20.1,
+    "timestamp": "2026-12-25T05:30:00.000Z",
+    "temperatureF": 16.5,
     "humidityPct": 73.7,
-    "windSpeedMph": 1,
-    "windGustMph": 7.38,
-    "windDirectionDeg": 159,
+    "windSpeedMph": 3.31,
+    "windGustMph": 4,
+    "windDirectionDeg": 160,
     "rainRateInPerHr": 0,
     "rainDayIn": 0,
-    "barometricPressureInHg": 29.808,
-    "pressureTrendInHg": 0.05,
+    "barometricPressureInHg": 29.857,
+    "pressureTrendInHg": 0.027,
     "uvIndex": null,
     "solarRadiationWm2": null
   },
@@ -25,18 +25,18 @@
     "gridY": 51,
     "observation": {
       "stationId": "KIKV",
-      "timestamp": "2026-12-24T23:35:00+00:00",
-      "temperatureC": -6,
-      "relativeHumidity": 67.746539049831,
-      "windSpeedKmh": 7.56,
-      "windDirectionDeg": 240,
-      "barometricPressurePa": 100950,
-      "textDescription": ""
+      "timestamp": "2026-12-25T04:35:00+00:00",
+      "temperatureC": -7,
+      "relativeHumidity": 62.292098497037,
+      "windSpeedKmh": 16.56,
+      "windDirectionDeg": 270,
+      "barometricPressurePa": 101020,
+      "textDescription": "Clear"
     },
     "forecast": [
       {
         "name": "Tonight",
-        "startTime": "2026-12-24T18:00:00-06:00",
+        "startTime": "2026-12-24T23:00:00-06:00",
         "endTime": "2026-12-25T06:00:00-06:00",
         "isDaytime": false,
         "temperature": 6,
@@ -53,7 +53,7 @@
         "isDaytime": true,
         "temperature": 33,
         "temperatureUnit": "F",
-        "windSpeed": "6 to 12 mph",
+        "windSpeed": "6 to 10 mph",
         "windDirection": "SSW",
         "shortForecast": "Sunny",
         "probabilityOfPrecipitation": 1
@@ -68,7 +68,7 @@
         "windSpeed": "2 to 9 mph",
         "windDirection": "SW",
         "shortForecast": "Mostly Cloudy",
-        "probabilityOfPrecipitation": 2
+        "probabilityOfPrecipitation": 1
       },
       {
         "name": "Saturday",
@@ -77,10 +77,10 @@
         "isDaytime": true,
         "temperature": 34,
         "temperatureUnit": "F",
-        "windSpeed": "2 to 6 mph",
+        "windSpeed": "2 to 7 mph",
         "windDirection": "NW",
-        "shortForecast": "Mostly Cloudy",
-        "probabilityOfPrecipitation": 5
+        "shortForecast": "Mostly Cloudy then Chance Light Snow",
+        "probabilityOfPrecipitation": 27
       },
       {
         "name": "Saturday Night",
@@ -205,41 +205,6 @@
     ],
     "hourly": [
       {
-        "startTime": "2026-12-24T18:00:00-06:00",
-        "temperature": 18,
-        "temperatureUnit": "F",
-        "shortForecast": "Mostly Clear",
-        "probabilityOfPrecipitation": 0
-      },
-      {
-        "startTime": "2026-12-24T19:00:00-06:00",
-        "temperature": 15,
-        "temperatureUnit": "F",
-        "shortForecast": "Mostly Clear",
-        "probabilityOfPrecipitation": 0
-      },
-      {
-        "startTime": "2026-12-24T20:00:00-06:00",
-        "temperature": 14,
-        "temperatureUnit": "F",
-        "shortForecast": "Clear",
-        "probabilityOfPrecipitation": 0
-      },
-      {
-        "startTime": "2026-12-24T21:00:00-06:00",
-        "temperature": 14,
-        "temperatureUnit": "F",
-        "shortForecast": "Clear",
-        "probabilityOfPrecipitation": 0
-      },
-      {
-        "startTime": "2026-12-24T22:00:00-06:00",
-        "temperature": 13,
-        "temperatureUnit": "F",
-        "shortForecast": "Clear",
-        "probabilityOfPrecipitation": 0
-      },
-      {
         "startTime": "2026-12-24T23:00:00-06:00",
         "temperature": 12,
         "temperatureUnit": "F",
@@ -285,7 +250,7 @@
         "startTime": "2026-12-25T05:00:00-06:00",
         "temperature": 7,
         "temperatureUnit": "F",
-        "shortForecast": "Clear",
+        "shortForecast": "Mostly Clear",
         "probabilityOfPrecipitation": 0
       },
       {
@@ -306,15 +271,15 @@
         "startTime": "2026-12-25T08:00:00-06:00",
         "temperature": 8,
         "temperatureUnit": "F",
-        "shortForecast": "Mostly Sunny",
-        "probabilityOfPrecipitation": 1
+        "shortForecast": "Sunny",
+        "probabilityOfPrecipitation": 0
       },
       {
         "startTime": "2026-12-25T09:00:00-06:00",
         "temperature": 12,
         "temperatureUnit": "F",
         "shortForecast": "Sunny",
-        "probabilityOfPrecipitation": 1
+        "probabilityOfPrecipitation": 0
       },
       {
         "startTime": "2026-12-25T10:00:00-06:00",
@@ -348,14 +313,14 @@
         "startTime": "2026-12-25T14:00:00-06:00",
         "temperature": 31,
         "temperatureUnit": "F",
-        "shortForecast": "Sunny",
+        "shortForecast": "Mostly Sunny",
         "probabilityOfPrecipitation": 1
       },
       {
         "startTime": "2026-12-25T15:00:00-06:00",
         "temperature": 32,
         "temperatureUnit": "F",
-        "shortForecast": "Sunny",
+        "shortForecast": "Mostly Sunny",
         "probabilityOfPrecipitation": 1
       },
       {
@@ -363,7 +328,7 @@
         "temperature": 32,
         "temperatureUnit": "F",
         "shortForecast": "Sunny",
-        "probabilityOfPrecipitation": 1
+        "probabilityOfPrecipitation": 0
       },
       {
         "startTime": "2026-12-25T17:00:00-06:00",
@@ -371,6 +336,41 @@
         "temperatureUnit": "F",
         "shortForecast": "Mostly Sunny",
         "probabilityOfPrecipitation": 1
+      },
+      {
+        "startTime": "2026-12-25T18:00:00-06:00",
+        "temperature": 32,
+        "temperatureUnit": "F",
+        "shortForecast": "Partly Cloudy",
+        "probabilityOfPrecipitation": 0
+      },
+      {
+        "startTime": "2026-12-25T19:00:00-06:00",
+        "temperature": 32,
+        "temperatureUnit": "F",
+        "shortForecast": "Partly Cloudy",
+        "probabilityOfPrecipitation": 0
+      },
+      {
+        "startTime": "2026-12-25T20:00:00-06:00",
+        "temperature": 31,
+        "temperatureUnit": "F",
+        "shortForecast": "Partly Cloudy",
+        "probabilityOfPrecipitation": 0
+      },
+      {
+        "startTime": "2026-12-25T21:00:00-06:00",
+        "temperature": 31,
+        "temperatureUnit": "F",
+        "shortForecast": "Mostly Cloudy",
+        "probabilityOfPrecipitation": 0
+      },
+      {
+        "startTime": "2026-12-25T22:00:00-06:00",
+        "temperature": 31,
+        "temperatureUnit": "F",
+        "shortForecast": "Mostly Cloudy",
+        "probabilityOfPrecipitation": 0
       }
     ]
   }
