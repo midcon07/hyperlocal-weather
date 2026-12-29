@@ -1973,5 +1973,10 @@
     "timestamp": "2026-12-29T05:52:15.797Z",
     "stationTemperatureF": 32,
     "nwsTemperatureC": 0
+  },
+  {
+    "timestamp": "2026-12-29T14:01:34.464Z",
+    "stationTemperatureF": 27.1,
+    "nwsTemperatureC": -2
   }
 ]
