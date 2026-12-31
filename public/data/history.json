@@ -2003,5 +2003,10 @@
     "timestamp": "2026-12-30T22:21:02.961Z",
     "stationTemperatureF": 41.1,
     "nwsTemperatureC": 5
+  },
+  {
+    "timestamp": "2026-12-31T02:50:24.601Z",
+    "stationTemperatureF": 36.1,
+    "nwsTemperatureC": 3
   }
 ]
