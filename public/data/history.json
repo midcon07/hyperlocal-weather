@@ -2018,5 +2018,10 @@
     "timestamp": "2026-12-31T17:33:49.438Z",
     "stationTemperatureF": 41.1,
     "nwsTemperatureC": null
+  },
+  {
+    "timestamp": "2026-12-31T22:48:52.689Z",
+    "stationTemperatureF": 42.5,
+    "nwsTemperatureC": 6
   }
 ]
