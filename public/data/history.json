@@ -2048,5 +2048,10 @@
     "timestamp": "2027-01-02T06:34:44.784Z",
     "stationTemperatureF": 38.2,
     "nwsTemperatureC": 4
+  },
+  {
+    "timestamp": "2027-01-02T13:59:21.628Z",
+    "stationTemperatureF": 37.5,
+    "nwsTemperatureC": null
   }
 ]
